@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="SN.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>agora que leu tudo isso eu preciso perguntar...</h1>
+        <h1>Quer namorar comigo? ❤️</h1>
+        <p>Pense com carinho antes de responder...</p>
+        
+        <div class="botoes">
+            <button id="btnSim" onclick="aceitou()">Sim!</button>
+            <button id="btnNao" onclick="fugir()">Não!</button>
+        </div>
+    </div>
+
+    <script>
+        function aceitou() {
+            // Abre a outra página em uma nova aba
+            window.open('obrigado.html', '_blank');
+        }
+
+        function fugir() {
+            const btnNao = document.getElementById('btnNao');
+            
+            // Muda o posicionamento para fixo na tela inteira
+            btnNao.style.position = 'fixed';
+
+            // Calcula os limites da tela para o botão não sair para fora
+            const larguraTela = window.innerWidth - btnNao.offsetWidth - 20;
+            const alturaTela = window.innerHeight - btnNao.offsetHeight - 20;
+
+            // Gera posições aleatórias dentro dos limites
+            const novoX = Math.max(10, Math.floor(Math.random() * larguraTela));
+            const novoY = Math.max(10, Math.floor(Math.random() * alturaTela));
+
+            // Aplica a nova posição
+            btnNao.style.left = novoX + 'px';
+            btnNao.style.top = novoY + 'px';
+        }
+    </script>
+
+</body>
+</html>
+</body>
+</html>

@@ -1,0 +1,88 @@
+/* Estilo base para todas as imagens flutuantes */
+.flutuante {
+    position: fixed;
+    z-index: 0; /* Fica atrás do card principal para não atrapalhar os botões */
+    pointer-events: none; /* Evita que a imagem atrapalhe o clique nos botões */
+    animation: flutuar 4s ease-in-out infinite;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.3));
+}
+
+/* Posição, tamanho e tempo individual de cada imagem */
+.img1 {
+    top: 10%;
+    left: 8%;
+    width: 220px;
+    animation-duration: 3.5s; /* Mais rápida */
+}
+
+.img2 {
+    bottom: 12%;
+    left: 15%;
+    width: 270px;
+    animation-duration: 4.5s;
+    animation-delay: 0.5s; /* Começa em um momento diferente */
+}
+
+.img3 {
+    top: 20%;
+    right: 8%;
+    width: 260px;
+    animation-duration: 5s;
+    animation-delay: 1s;
+}
+
+/* flutuar */
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0px) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(4deg); /* Sobe 20px e inclina levemente */
+    }
+}
+
+/* celular */
+@media (max-width: 600px) {
+    .img1 { width: 90px; top: 5%; left: 5%; }
+    .img2 { width: 100px; bottom: 5%; left: 5%; }
+    .img3 { width: 95px; top: 5%; right: 5%; }
+}
+
+
+/* video */
+
+/* Camada escura opcional entre o vídeo e o conteúdo */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.45); /* Ajuste o 0.45 para mais claro ou mais escuro */
+    z-index: -1;
+}
+
+.texto-sobre-video {
+    position: fixed;
+    top: 8%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+    pointer-events: none;
+    text-align: center;
+}
+
+#videoFundo {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    object-fit: cover;
+    object-position: center center; /* Mude para "center top" ou "50% 35%" se cortar rostos/objetos */
+    z-index: -2;
+}

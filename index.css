@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: bisque;
+    position: relative;
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0 0 40px;
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 60px);
+    text-align: center;
+    color: rgb(129, 2, 2);
+    padding: 0 15px;
+    margin-top: 24px;
+    filter: drop-shadow(0 0 15px beige);
+}
+
+#div1 {
+    text-align: center;
+    padding: 0 16px;
+    max-width: 760px;
+    margin: 0 auto 28px;
+    line-height: 1.5;
+    font-size: 19px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(143, 46, 127);
+    text-align: center;
+    position: relative;
+    font-size: 19px;
+    text-shadow: 0 0 12px rgb(160, 2, 2);
+}
+
+#mais{
+
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: aliceblue;
+    border: none;
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    margin: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    
+    width: 20%;
+    max-width: 200px;
+    min-height: 20px;
+    margin: 67px auto;
+
+    background: linear-gradient( rgb(133, 0, 18), rgb(71, 5, 0));
+
+}
+
+#g1 {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  margin-top: 20px;        
+  margin-bottom: 40px;     
+}
+
+.FG {
+  width: 450px;            
+  max-width: 100%;       
+  height: auto;            
+}
+
+a{
+    text-decoration: none;
+    font-size: 44px;
+}
